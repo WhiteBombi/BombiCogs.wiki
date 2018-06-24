@@ -3,7 +3,7 @@
 The plugin system on RED-DiscordBot works through user maintained repositories which can be enabled by adding them into the bot straight from the Discord server the bot is connected to. After a repository has been added, plugins ("Cogs") can be installed by referencing the repository and a cog within that repository.
 
 Install repository:
-> ```[p]cog repo add BomboCogs https://github.com/WhiteBombo/BomboCogs```
+> ```[p]cog repo add BombiCogs https://github.com/WhiteBombi/BomboCogs```
 
 > _Output:_
 > ```
@@ -18,11 +18,11 @@ Agree you have read the message:
 
 > _Output:_
 > ```
-> Repo 'BomboCogs' added.
+> Repo 'BombiCogs' added.
 > ```
 
 Available cogs in a repository can be found with:
-> ```[p]cog list BomboCogs```
+> ```[p]cog list BombiCogs```
 
 Available cogs can be installed with:
-> ```[p]cog install BomboCogs countdown```
+> ```[p]cog install BombiCogs countdown```
